@@ -123,16 +123,3 @@ footer{
     bottom: 0;
     margin-top: 10rem;
 }
-
-
-
-/* === dark mode: tokens only (7.9) === */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-surface: hsl(25 15% 10%);
-    --color-ink: hsl(40 30% 92%);
-    --color-muted: hsl(30 10% 70%);
-    --color-accent: hsl(32 90% 62%);
-    --color-line: hsl(25 10% 28%);
-  }
-}

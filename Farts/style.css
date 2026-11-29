@@ -1,0 +1,50 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    background-color: black;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: first baseline;
+    width: 50rem;
+    min-height:50rem;
+    gap: 1rem;
+    transition: transform 6000ms ease-in;
+    transform: rotate(7200);
+    position: relative;
+}
+div{
+    padding: 5rem;
+    position: absolute;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+div:nth-child(1){
+    background-color: gray;
+    animation: loop 5s linear infinite, rainbow 1s linear infinite;
+}
+
+
+
+@keyframes loop {
+    0% {transform:translate(0,0)}
+    25% {transform:translate(0,40rem)}
+    50% {transform:translate(70rem,70rem)}
+    75% {transform:translate(70rem,0)}
+    100% {transform:translateY(0)}
+}
+@keyframes rainbow{
+    0% {background-color: red;}
+    25% {background-color: orange;}
+    50% {background-color: yellow;}
+    75% {background-color: green;}
+    100% {background-color: blue;}
+}
