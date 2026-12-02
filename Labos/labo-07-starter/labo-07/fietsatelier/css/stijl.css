@@ -2,9 +2,153 @@
 
 /* === tokens for look A: colours, fonts, radius, type scale, spacing scale === */
 :root {
+  --surface: hsl(40 30% 96%);
+  --ink: hsl(220 20% 15%);
+  --muted: hsl(220 10% 42%);
+  --accent: hsl(160 50% 30%);
+  --line: hsl(40 15% 82%);
 
+  --font-head: Georgia, serif;
+  --font-body: Verdana, sans-serif;
+  --radius: 0;
+
+  --text-s: 0.8rem;
+  --text-m: 1rem;
+  --text-l: 1.25rem;
+  --text-xl: 1.563rem;
+  --text-xxl: 1.953rem;
+
+  --space-xs: 0.25rem;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --space-xl: 4rem;
 }
 
+@font-face{
+    font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face{
+    font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face{
+    font-family: "Faunces";
+  src: url("../fonts/fraunces-latin-wght-normal.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
 /* === base === */
+body{
+    background-color: var(--surface);
+    color: var(--ink);
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: 0.5fr 3fr 0.5fr;
+    line-height: 1.5;
+}
+.kop{
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid black;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-m);
+}
+
+.naam, nav ul li a{
+    font-size: var(--text-xxl);
+    font-weight: bold;
+}
+nav ul{
+    display: flex;
+    gap: var(--space-m);
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: bold;
+}
+nav ul li a:hover, nav ul li a:focus{
+    text-decoration: underline 2px;
+}
+main{
+
+}
+.intro{
+    max-width: 44rem;
+    padding: var(--space-xl);
+}
+.intro h1{
+    font-size: var(--text-xxl);
+    font-weight: bold;
+    line-height: 1.1;
+    margin-bottom: var(--space-m);
+}
+.bovenkop{
+    font-size: var(--text-s);
+    color: var(--accent);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding-bottom: var(--space-s);
+}
+.lead{
+    color: var(--muted);
+    font-size: var(--text-l);
+    margin-bottom: var(--space-l);
+}
+.knop{
+    background-color: var(--accent);
+    color: var(--surface);
+    font-weight: bold;
+    padding: var(--space-s) var(--space-m);
+    text-decoration: none;
+    border-radius: var(--radius);
+}
+.diensten{
+    padding: var(--space-l) var(--space-xl);
+}
+.diensten h2{
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-m);
+}
+.kaarten{
+    display: grid;
+    grid-template-columns: repeat(3,20rem);
+    gap: var(--space-m);
+    list-style: none;
+    padding: 0;
+}
+.kaart{
+    border: 1px solid var(--accent);
+    padding: var(--space-m);
+}
+.kaart h3{
+    font-size: var(--text-l);
+    margin-bottom: var(--space-s);
+    color: var(--muted);
+}
+.prijs{
+    color: var(--accent);
+    font-weight: bold;
+}
+footer{
+    border-top: 2px solid black;
+    padding: var(--space-m) var(--space-l);
+    color: var(--accent);
+    font-size: var(--text-s);
+}
 
 /* === header, intro, cards, footer: every colour via var(), nothing hard-coded === */

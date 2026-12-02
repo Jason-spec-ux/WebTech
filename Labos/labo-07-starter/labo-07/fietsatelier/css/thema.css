@@ -1,3 +1,14 @@
 /* thema.css - labo 7, fietsatelier: look B
    Leave this file empty for screenshot A.
    For screenshot B: only @font-face rules and one :root block with the tokens of look B. */
+   :root {
+  --surface: hsl(195 40% 95%);
+  --ink: hsl(200 50% 12%);
+  --muted: hsl(200 15% 38%);
+  --accent: hsl(350 75% 40%);
+  --line: hsl(195 20% 78%);
+
+  --font-head: "Fraunces", Georgia, serif;
+  --font-body: "Atkinson Hyperlegible", Verdana, sans-serif;
+  --radius: 1rem;
+}
