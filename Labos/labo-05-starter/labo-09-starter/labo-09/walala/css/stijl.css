@@ -1,0 +1,16 @@
+/* stijl.css - labo 9, naar Camille Walala (reset.css is linked before this file) */
+
+/* === tokens: seven colours and the thickness of the black line === */
+:root {
+
+}
+
+/* === the canvas in the middle of the window (4.7); the lines are its padding and its gap === */
+
+/* === the three columns on the left: blocks, stripes (8.7), yellow === */
+
+/* === the panel on the right: a grid inside the grid (4.6) === */
+
+/* === nine dashes: move, then turn (8.3) === */
+
+/* === squares: two layers of lines (8.7) === */

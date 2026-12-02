@@ -1,0 +1,27 @@
+/* stijl.css - labo 9, aanmelden (reset.css and fonts.css are linked before this file) */
+
+/* === tokens: colours, the font, sizes, one duration and one curve; accent-color for the checkbox (9.7) === */
+:root {
+
+}
+
+/* === base: the phone. The panel fills the window (6.3), with a subtle gradient (8.7) === */
+
+/* === one focus ring for everything that can take focus (9.7) === */
+
+/* === the tabs === */
+
+/* === the form: fields, labels, the checkbox === */
+
+/* === errors: hidden until the user has filled in the field wrongly (9.6) === */
+
+/* === the button: the transition on the base state (8.2) === */
+
+/* === hover only where hovering exists (6.9) === */
+@media (hover: hover) {
+
+}
+
+/* === from 50rem: a card in the middle of the page (6.4) === */
+
+/* === reduced motion (8.5) === */

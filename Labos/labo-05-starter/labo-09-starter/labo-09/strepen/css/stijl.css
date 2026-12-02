@@ -1,0 +1,12 @@
+/* stijl.css - labo 9, strepen (reset.css is linked before this file) */
+
+/* === tokens: a picture has no roles, so name each token after its colour === */
+:root {
+
+}
+
+/* === the canvas: four columns that fill the window (4.5) === */
+
+/* === column 1: six dashes (8.3), bands and a corner (8.7) === */
+
+/* === column 2 to 4: one repeating gradient each (8.7) === */

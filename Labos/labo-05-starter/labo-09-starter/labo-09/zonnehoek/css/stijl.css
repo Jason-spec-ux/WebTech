@@ -1,0 +1,28 @@
+/* stijl.css - labo 9, zonnehoek (reset.css and fonts.css are linked before this file) */
+
+/* === tokens === */
+:root {
+
+}
+
+/* === base === */
+
+/* === the bar and the menu button === */
+
+/* === the menu: a popover under the bar on narrow screens (8.8, 8.9) === */
+
+/* === the questions: details and summary (8.8), an arrow that turns (8.6) === */
+
+/* === hover only where hovering exists (6.9) === */
+@media (hover: hover) {
+
+}
+
+/* === from 48rem: no button, the navigation is a plain row (8.9) === */
+@media (width >= 48rem) {
+
+}
+
+/* === footer === */
+
+/* === reduced motion (8.5) === */
