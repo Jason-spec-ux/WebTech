@@ -2,102 +2,61 @@
 
 /* === tokens === */
 :root {
-  --paper: hsl(40 30% 97%);
-  --ink: hsl(210 25% 12%);
-  --muted: hsl(210 10% 42%);
   --hue: 210;
-
-  --band-1:  hsl(var(--hue) 55% 95%);
-  --band-2:  hsl(var(--hue) 55% 85%);
-  --band-3:  hsl(var(--hue) 55% 75%);
-  --band-4:  hsl(var(--hue) 55% 65%);
-  --band-5:  hsl(var(--hue) 55% 55%);
-  --band-6:  hsl(var(--hue) 55% 45%);
-  --band-7:  hsl(var(--hue) 55% 35%);
-  --band-8:  hsl(var(--hue) 55% 25%);
-  --band-9:  hsl(var(--hue) 55% 15%);
-  --band-10: hsl(var(--hue) 55% 5%);
-
-  --heading-font: Georgia, serif;
-  --heading-size: 1.5rem;
-  --heading-leading: 1.2;
-
-  --sub-color: var(--muted);
-  --sub-size: 0.875rem;
-
-  --label-font: Verdana, sans-serif;
-  --label-size: 0.875rem;
-  --label-weight: 700;
-  --label-pad-left: 1rem;
-  --label-color: var(--ink);       
-  --label-color-inverse: var(--paper);
-
-  --pad: 2rem;
+  --color-papier: hsl(40 30% 97%);
+  --color-inkt: hsl(210 25% 12%);
+  --color-gedempt: hsl(210 10% 42%);
+  --font-kop: Georgia, serif;
+  --font-label: Verdana, sans-serif;
+  --text-kop: 1.5rem;
+  --text-s: 0.875rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
 }
 
 /* === base === */
-
-
-/* === the ten steps: one rule per step === */
 body{
     display: grid;
     grid-template-rows: auto 1fr;
     min-height: 100vh;
-    padding: 0;
-    margin: 0;
+    background-color: var(--color-papier);
 }
 header{
-    display: flex;
-    flex-direction: column;
-    background-color: var(--paper);
-    padding: 1rem 1rem 1rem 0.5rem;
-    gap: 1rem;
+    padding: 1rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    line-height: 1.2;
 }
 header p{
-    color: var(--sub-color);
-    font-size: var(--sub-size);
+    font-size: 0.875rem;
+    color: var(--color-gedempt);
 }
 .ladder{
     display: grid;
     grid-template-rows: repeat(10, 1fr);
 }
-.trede{
-    font-weight: var(--label-weight);
-    font-size: var(--label-size);
-    padding: var(--label-pad-left);
-    color: var(--label-color);
-    font-family: var(--label-font);
+.trede {
+  display: flex;
+  align-items: center;
+  padding-left: var(--space-m);
+  font-family: var(--font-label);
+  font-size: var(--text-s);
+  font-weight: bold;
+  color: var(--color-inkt);
 }
-.trede:nth-child(1){
-    background-color: hsl(var(--hue) 55% 95%);
+.trede:nth-child(n+6){
+    color: var(--color-papier);
 }
-.trede:nth-child(2){
-    background-color: hsl(var(--hue) 55% 85%);
-}
-.trede:nth-child(3){
-    background-color: hsl(var(--hue) 55% 75%);
-}
-.trede:nth-child(4){
-    background-color: hsl(var(--hue) 55% 65%);
-}
-.trede:nth-child(5){
-    background-color: hsl(var(--hue) 55% 55%);
-}
-.trede:nth-child(6),.trede:nth-child(7),.trede:nth-child(8),.trede:nth-child(9),.trede:nth-child(10){
-    color: var(--label-color-inverse);
-}
-.trede:nth-child(6){
-    background-color: hsl(var(--hue) 55% 45%);
-}
-.trede:nth-child(7){
-    background-color: hsl(var(--hue) 55% 35%);
-}
-.trede:nth-child(8){
-    background-color: hsl(var(--hue) 55% 25%);
-}
-.trede:nth-child(9){
-    background-color: hsl(var(--hue) 55% 15%);
-}
-.trede:nth-child(10){
-    background-color: hsl(var(--hue) 55% 5%);
-}
+.trede:nth-child(1)  { background: hsl(var(--hue) 55% 95%); }
+.trede:nth-child(2)  { background: hsl(var(--hue) 55% 85%); }
+.trede:nth-child(3)  { background: hsl(var(--hue) 55% 75%); }
+.trede:nth-child(4)  { background: hsl(var(--hue) 55% 65%); }
+.trede:nth-child(5)  { background: hsl(var(--hue) 55% 55%); }
+.trede:nth-child(6)  { background: hsl(var(--hue) 55% 45%); }
+.trede:nth-child(7)  { background: hsl(var(--hue) 55% 35%); }
+.trede:nth-child(8)  { background: hsl(var(--hue) 55% 25%); }
+.trede:nth-child(9)  { background: hsl(var(--hue) 55% 15%); }
+.trede:nth-child(10) { background: hsl(var(--hue) 55% 5%); }
+
+
+/* === the ten steps: one rule per step === */
