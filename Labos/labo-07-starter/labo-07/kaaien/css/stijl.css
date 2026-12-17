@@ -4,11 +4,38 @@
 
 /* === tokens === */
 :root {
-
+  --font-kop: "Fraunces", Georgia, serif;
+  --font-tekst: Verdana, sans-serif;
+  --color-surface: hsl(200 30% 97%);
+  --color-ink: hsl(205 40% 12%);
+  --color-muted: hsl(205 12% 40%);
+  --color-accent: hsl(200 70% 32%);
+  --color-line: hsl(200 20% 82%);
+  --color-vlak: rgb(0 0 0 / 0.55);
+  --held-min: 70svh;
+  --held-rand: clamp(1rem, 5vw, 4rem);
+  --text-held: clamp(2rem, 4vw + 1rem, 3.5rem);
+  --max-paneel: 36rem;
+  --max-inhoud: 64rem;
+  --kolom-min: 18rem;
+  --kader-min: 18rem;
+  --kompas: 8rem;
+  --measure: 65ch;
 }
 
 /* === base === */
-
+body{
+    max-height: 100vh;
+    display: grid;
+    grid-template-rows: 1fr 1fr 0.5fr;
+}
 /* === the hero: photo as background, text on a dark panel (7.10, F7.10) === */
+.held{
+    min-height: 70svh;
+    display: flex;
+    align-items: end;
+    border: 2px solid red;
+    background-image: url(af);
+}
 
 /* === main, aside with a corner decoration, footer with a repeating tile === */
